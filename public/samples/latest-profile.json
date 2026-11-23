@@ -8,10 +8,10 @@
     "repository": "https://github.com/corderro-artz/kata"
   },
   "build": {
-    "generatedAt": "2026-11-16T12:32:35.265Z",
-    "commit": "78ff2c38c365ed342ef33cab295582635c1087f4",
+    "generatedAt": "2026-11-23T14:14:08.100Z",
+    "commit": "69e01d77bd3f8b30aa83ac6ef4a00878994fd969",
     "branch": "main",
-    "durationMs": 5893.1,
+    "durationMs": 5992.08,
     "bundle": {
       "initialGzipKB": 27.74,
       "totalGzipKB": 193.08
@@ -20,16 +20,16 @@
   "performance": {
     "budgets": {
       "firstRenderMs": {
-        "actual": 53.13,
+        "actual": 53.2,
         "target": 100,
         "pass": true
       },
       "viewSwitchMs": {
-        "actual": 6.9,
+        "actual": 5.2,
         "target": 50
       },
       "expandCollapseMs": {
-        "actual": 1,
+        "actual": 1.1,
         "target": 16
       },
       "longTasks": {
@@ -39,23 +39,23 @@
     },
     "lighthouse": {
       "mobile": {
-        "score": 100,
-        "fcp": 1353.2,
-        "lcp": 1607.03,
-        "tbt": 5,
+        "score": 99.67,
+        "fcp": 1353.4,
+        "lcp": 1609.22,
+        "tbt": 8.33,
         "cls": 0
       },
       "desktop": {
-        "score": 89.67,
-        "fcp": 1374.5,
-        "lcp": 1578.32,
-        "tbt": 5.17,
+        "score": 90,
+        "fcp": 1383.98,
+        "lcp": 1562.81,
+        "tbt": 3.83,
         "cls": 0
       }
     },
     "coreWebVitals": {
       "lcp": {
-        "actual": 1607.03,
+        "actual": 1609.22,
         "target": 2500,
         "unit": "ms"
       },
@@ -97,7 +97,7 @@
     "themes": 6
   },
   "environment": {
-    "node": "v24.22.2",
+    "node": "v24.22.3",
     "platform": "linux x64",
     "cpu": "AMD EPYC 7763 64-Core Processor",
     "chromePath": "unknown"
