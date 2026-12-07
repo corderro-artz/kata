@@ -1,8 +1,8 @@
 # Kata Performance Report
 
 - Version: 0.1.0-alpha
-- Generated: 2026-11-30T15:02:34.188Z
-- Commit: 105ff1575333fe6d0d6d326a84dbd472476ee485
+- Generated: 2026-12-07T14:54:18.864Z
+- Commit: 4f5071817d43f716e3d6239520f843ab1975d19a
 - Branch: main
 - Runs: 3 (3-run average)
 
@@ -10,9 +10,9 @@
 
 - Node: v24.22.3
 - Platform: linux x64
-- CPU: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+- CPU: INTEL(R) XEON(R) PLATINUM 8573C
 - Chrome: unknown
-- Build duration: 5961.27 ms
+- Build duration: 5677.12 ms
 
 ## Kata Spec Budgets
 
@@ -20,9 +20,9 @@ Source: internal
 
 | Budget | Status | Actual | Target | Source |
 | --- | --- | --- | --- | --- |
-| First render | PASS | 53.3 ms | 100 ms | 6.1 Hard Constraints |
-| View switch | PASS | 4.63 ms | 50 ms | 6.1 Hard Constraints |
-| Expand/collapse | PASS | 0.87 ms | 16 ms | 6.1 Hard Constraints |
+| First render | PASS | 50.2 ms | 100 ms | 6.1 Hard Constraints |
+| View switch | PASS | 3.57 ms | 50 ms | 6.1 Hard Constraints |
+| Expand/collapse | PASS | 0.83 ms | 16 ms | 6.1 Hard Constraints |
 | Initial bundle gzip | PASS | 27.74 KB (28402 B) | 50.00 KB (51200 B) | 7. Bundle Strategy |
 | Long tasks over 50ms | PASS | 0 count | 0 count | 6.1 Hard Constraints |
 
@@ -30,45 +30,45 @@ Source: internal
 
 - Initial raw: 85.59 KB (87643 B)
 - Initial gzip: 27.74 KB (28402 B)
-- Total raw: 459.48 KB (470507 B)
-- Total gzip: 193.08 KB (197717 B)
+- Total raw: 459.49 KB (470519 B)
+- Total gzip: 193.10 KB (197731 B)
 
 ## Lighthouse
 
 ### Mobile
 
-- Score: 99
-- FCP: 1389.25 ms
-- Speed Index: 1389.25 ms
-- LCP: 1569.25 ms
-- TBT: 5 ms
+- Score: 99.33
+- FCP: 1372.06 ms
+- Speed Index: 1372.06 ms
+- LCP: 1574.09 ms
+- TBT: 3.67 ms
 - CLS: 0
-- Main-thread work: 551.03 ms
-- Script bootup: 62.35 ms
+- Main-thread work: 496.1 ms
+- Script bootup: 55.13 ms
 
 ### Desktop
 
-- Score: 89.33
-- FCP: 1365.74 ms
-- Speed Index: 1365.74 ms
-- LCP: 1630.49 ms
-- TBT: 6.67 ms
+- Score: 90
+- FCP: 1382.38 ms
+- Speed Index: 1382.38 ms
+- LCP: 1558.38 ms
+- TBT: 1.17 ms
 - CLS: 0
-- Main-thread work: 558.33 ms
-- Script bootup: 66.68 ms
+- Main-thread work: 476.65 ms
+- Script bootup: 58.48 ms
 
 ## App Interaction Metrics
 
-- First render: 53.3 ms
-- Parse worker time: 0.43 ms
+- First render: 50.2 ms
+- Parse worker time: 0.4 ms
 - Parse node count: 82
-- Max view switch: 4.63 ms
-- Max tree toggle: 0.87 ms
+- Max view switch: 3.57 ms
+- Max tree toggle: 0.83 ms
 - Long tasks: 0
 - Max long task: 0 ms
-- DOMContentLoaded: 31.9 ms
-- Load event: 47.23 ms
-- JS heap used: 1986.93 KB (2034619 B)
+- DOMContentLoaded: 31 ms
+- Load event: 42.03 ms
+- JS heap used: 3449.31 KB (3532097 B)
 
 ## Google Core Web Vitals
 
@@ -76,7 +76,7 @@ Source: https://web.dev/articles/vitals
 
 | Metric | Status | Actual | Target | Note |
 | --- | --- | --- | --- | --- |
-| Largest Contentful Paint | PASS | 1569.25 ms | 2500 ms | web.dev defines good LCP as 2.5s or less at the 75th percentile. |
+| Largest Contentful Paint | PASS | 1574.09 ms | 2500 ms | web.dev defines good LCP as 2.5s or less at the 75th percentile. |
 | Cumulative Layout Shift | PASS | 0 | 0.1 | web.dev defines good CLS as 0.1 or less at the 75th percentile. |
 
 - web.dev defines good INP as 200ms or less at the 75th percentile.
@@ -88,8 +88,8 @@ Source: https://developer.chrome.com/docs/lighthouse/performance/performance-sco
 
 | Metric | Status | Actual | Target | Note |
 | --- | --- | --- | --- | --- |
-| Mobile Lighthouse score | PASS | 99 | 90 | Chrome Docs classifies 90-100 as Good. |
-| Desktop Lighthouse score | FAIL | 89.33 | 90 | Chrome Docs classifies 90-100 as Good. |
+| Mobile Lighthouse score | PASS | 99.33 | 90 | Chrome Docs classifies 90-100 as Good. |
+| Desktop Lighthouse score | PASS | 90 | 90 | Chrome Docs classifies 90-100 as Good. |
 
 - Lighthouse 10 weights: FCP 10%, Speed Index 10%, LCP 25%, TBT 30%, CLS 25%.
 - Scores fluctuate with device conditions and test variability; use repeated runs for trend analysis.

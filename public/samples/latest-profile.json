@@ -8,28 +8,28 @@
     "repository": "https://github.com/corderro-artz/kata"
   },
   "build": {
-    "generatedAt": "2026-11-30T15:02:34.188Z",
-    "commit": "105ff1575333fe6d0d6d326a84dbd472476ee485",
+    "generatedAt": "2026-12-07T14:54:18.864Z",
+    "commit": "4f5071817d43f716e3d6239520f843ab1975d19a",
     "branch": "main",
-    "durationMs": 5961.27,
+    "durationMs": 5677.12,
     "bundle": {
       "initialGzipKB": 27.74,
-      "totalGzipKB": 193.08
+      "totalGzipKB": 193.1
     }
   },
   "performance": {
     "budgets": {
       "firstRenderMs": {
-        "actual": 53.3,
+        "actual": 50.2,
         "target": 100,
         "pass": true
       },
       "viewSwitchMs": {
-        "actual": 6.7,
+        "actual": 5.1,
         "target": 50
       },
       "expandCollapseMs": {
-        "actual": 1.1,
+        "actual": 0.9,
         "target": 16
       },
       "longTasks": {
@@ -39,23 +39,23 @@
     },
     "lighthouse": {
       "mobile": {
-        "score": 99,
-        "fcp": 1389.25,
-        "lcp": 1569.25,
-        "tbt": 5,
+        "score": 99.33,
+        "fcp": 1372.06,
+        "lcp": 1574.09,
+        "tbt": 3.67,
         "cls": 0
       },
       "desktop": {
-        "score": 89.33,
-        "fcp": 1365.74,
-        "lcp": 1630.49,
-        "tbt": 6.67,
+        "score": 90,
+        "fcp": 1382.38,
+        "lcp": 1558.38,
+        "tbt": 1.17,
         "cls": 0
       }
     },
     "coreWebVitals": {
       "lcp": {
-        "actual": 1569.25,
+        "actual": 1574.09,
         "target": 2500,
         "unit": "ms"
       },
@@ -99,7 +99,7 @@
   "environment": {
     "node": "v24.22.3",
     "platform": "linux x64",
-    "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
     "chromePath": "unknown"
   }
 }
