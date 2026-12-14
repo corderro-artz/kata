@@ -8,19 +8,19 @@
     "repository": "https://github.com/corderro-artz/kata"
   },
   "build": {
-    "generatedAt": "2026-12-07T14:54:18.864Z",
-    "commit": "4f5071817d43f716e3d6239520f843ab1975d19a",
+    "generatedAt": "2026-12-14T20:34:14.571Z",
+    "commit": "3104c0f2e1431309ef22825fd0387b85bd4687a7",
     "branch": "main",
-    "durationMs": 5677.12,
+    "durationMs": 5626.94,
     "bundle": {
       "initialGzipKB": 27.74,
-      "totalGzipKB": 193.1
+      "totalGzipKB": 193.09
     }
   },
   "performance": {
     "budgets": {
       "firstRenderMs": {
-        "actual": 50.2,
+        "actual": 53.47,
         "target": 100,
         "pass": true
       },
@@ -40,22 +40,22 @@
     "lighthouse": {
       "mobile": {
         "score": 99.33,
-        "fcp": 1372.06,
-        "lcp": 1574.09,
-        "tbt": 3.67,
+        "fcp": 1376.69,
+        "lcp": 1580.76,
+        "tbt": 3.83,
         "cls": 0
       },
       "desktop": {
         "score": 90,
-        "fcp": 1382.38,
-        "lcp": 1558.38,
-        "tbt": 1.17,
+        "fcp": 1385.09,
+        "lcp": 1562.09,
+        "tbt": 2.33,
         "cls": 0
       }
     },
     "coreWebVitals": {
       "lcp": {
-        "actual": 1574.09,
+        "actual": 1580.76,
         "target": 2500,
         "unit": "ms"
       },
