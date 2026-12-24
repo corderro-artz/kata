@@ -39,3 +39,20 @@ jobs:
           name: dist
           path: dist/
           retention-days: 7
+
+  # The one status check the "Protect main" ruleset requires, so adding a job above means listing it
+  # in `needs` here and nothing in the ruleset changes. A job that fails or is cancelled makes this
+  # fail; `always()` is what lets it report that instead of being skipped itself. Jobs that only run
+  # on a release are left out on purpose: they are skipped on a pull request.
+  ci:
+    if: ${{ always() }}
+    needs:
+      - check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if any job did not pass
+        if: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}
+        run: exit 1
+
+      - name: Every job passed
+        run: echo "All jobs passed."
