@@ -1,8 +1,8 @@
 # Kata Performance Report
 
 - Version: 0.1.0-alpha
-- Generated: 2026-12-28T12:53:52.728Z
-- Commit: c6aaead70957f7bc434c86cf498d4d59c8771ba6
+- Generated: 2026-12-30T06:57:22.992Z
+- Commit: 5612726cc714b051dab8a5eadef4952054c57d48
 - Branch: main
 - Runs: 3 (3-run average)
 
@@ -10,9 +10,9 @@
 
 - Node: v24.24.0
 - Platform: linux x64
-- CPU: INTEL(R) XEON(R) PLATINUM 8573C
+- CPU: AMD EPYC 9V45 96-Core Processor
 - Chrome: unknown
-- Build duration: 5426.03 ms
+- Build duration: 4140.24 ms
 
 ## Kata Spec Budgets
 
@@ -20,9 +20,9 @@ Source: internal
 
 | Budget | Status | Actual | Target | Source |
 | --- | --- | --- | --- | --- |
-| First render | PASS | 50.5 ms | 100 ms | 6.1 Hard Constraints |
-| View switch | PASS | 3.57 ms | 50 ms | 6.1 Hard Constraints |
-| Expand/collapse | PASS | 0.87 ms | 16 ms | 6.1 Hard Constraints |
+| First render | PASS | 52.1 ms | 100 ms | 6.1 Hard Constraints |
+| View switch | PASS | 2.67 ms | 50 ms | 6.1 Hard Constraints |
+| Expand/collapse | PASS | 0.67 ms | 16 ms | 6.1 Hard Constraints |
 | Initial bundle gzip | PASS | 27.74 KB (28402 B) | 50.00 KB (51200 B) | 7. Bundle Strategy |
 | Long tasks over 50ms | PASS | 0 count | 0 count | 6.1 Hard Constraints |
 
@@ -30,45 +30,45 @@ Source: internal
 
 - Initial raw: 85.59 KB (87643 B)
 - Initial gzip: 27.74 KB (28402 B)
-- Total raw: 459.47 KB (470494 B)
-- Total gzip: 193.07 KB (197705 B)
+- Total raw: 459.48 KB (470504 B)
+- Total gzip: 193.09 KB (197723 B)
 
 ## Lighthouse
 
 ### Mobile
 
 - Score: 99.67
-- FCP: 1362.73 ms
-- Speed Index: 1362.73 ms
-- LCP: 1590.8 ms
-- TBT: 5.33 ms
+- FCP: 1351.54 ms
+- Speed Index: 1351.54 ms
+- LCP: 1546.04 ms
+- TBT: 0 ms
 - CLS: 0
-- Main-thread work: 570.97 ms
-- Script bootup: 57.39 ms
+- Main-thread work: 443.94 ms
+- Script bootup: 43.65 ms
 
 ### Desktop
 
 - Score: 90
-- FCP: 1373.01 ms
-- Speed Index: 1373.01 ms
-- LCP: 1574.27 ms
-- TBT: 2.17 ms
+- FCP: 1374.75 ms
+- Speed Index: 1374.75 ms
+- LCP: 1543.58 ms
+- TBT: 0 ms
 - CLS: 0
-- Main-thread work: 472.02 ms
-- Script bootup: 61.66 ms
+- Main-thread work: 382.48 ms
+- Script bootup: 44.29 ms
 
 ## App Interaction Metrics
 
-- First render: 50.5 ms
-- Parse worker time: 0.4 ms
+- First render: 52.1 ms
+- Parse worker time: 0.3 ms
 - Parse node count: 82
-- Max view switch: 3.57 ms
-- Max tree toggle: 0.87 ms
+- Max view switch: 2.67 ms
+- Max tree toggle: 0.67 ms
 - Long tasks: 0
 - Max long task: 0 ms
-- DOMContentLoaded: 31.1 ms
-- Load event: 43.53 ms
-- JS heap used: 1857.73 KB (1902312 B)
+- DOMContentLoaded: 25.33 ms
+- Load event: 36.17 ms
+- JS heap used: 1797.98 KB (1841130 B)
 
 ## Google Core Web Vitals
 
@@ -76,7 +76,7 @@ Source: https://web.dev/articles/vitals
 
 | Metric | Status | Actual | Target | Note |
 | --- | --- | --- | --- | --- |
-| Largest Contentful Paint | PASS | 1590.8 ms | 2500 ms | web.dev defines good LCP as 2.5s or less at the 75th percentile. |
+| Largest Contentful Paint | PASS | 1546.04 ms | 2500 ms | web.dev defines good LCP as 2.5s or less at the 75th percentile. |
 | Cumulative Layout Shift | PASS | 0 | 0.1 | web.dev defines good CLS as 0.1 or less at the 75th percentile. |
 
 - web.dev defines good INP as 200ms or less at the 75th percentile.
