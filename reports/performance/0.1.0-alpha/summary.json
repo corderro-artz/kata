@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-30T06:57:22.992Z",
+  "generatedAt": "2026-12-30T14:09:44.102Z",
   "version": "0.1.0-alpha",
   "git": {
-    "commit": "5612726cc714b051dab8a5eadef4952054c57d48",
+    "commit": "e5220b3b5b1f2b57c991b97753594aeb8a4bf535",
     "branch": "main"
   },
   "environment": {
     "node": "v24.24.0",
     "platform": "linux x64",
-    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
     "chromePath": "unknown"
   },
   "build": {
-    "durationMs": 4140.24
+    "durationMs": 6184.89
   },
   "bundle": {
     "initial": {
@@ -32,8 +32,8 @@
       ]
     },
     "total": {
-      "rawBytes": 470504,
-      "gzipBytes": 197723,
+      "rawBytes": 470502,
+      "gzipBytes": 197710,
       "files": [
         {
           "path": "assets/export.worker-BY7qUjYF.js",
@@ -147,8 +147,8 @@
         },
         {
           "path": "samples/latest-profile.json",
-          "rawBytes": 2033,
-          "gzipBytes": 843
+          "rawBytes": 2031,
+          "gzipBytes": 830
         },
         {
           "path": "sw.js",
@@ -275,8 +275,8 @@
       },
       {
         "path": "samples/latest-profile.json",
-        "rawBytes": 2033,
-        "gzipBytes": 843
+        "rawBytes": 2031,
+        "gzipBytes": 830
       },
       {
         "path": "sw.js",
@@ -293,9 +293,9 @@
   "app": {
     "startup": {
       "ready": true,
-      "initialReadyMs": 52.1,
+      "initialReadyMs": 56.83,
       "currentView": "tree",
-      "parseMs": 0.3,
+      "parseMs": 0.43,
       "parseNodeCount": 82,
       "latestViewSwitchMs": null,
       "latestTreeToggleMs": null,
@@ -306,28 +306,28 @@
         "maxDuration": 0,
         "totalDuration": 0
       },
-      "lastUpdatedAt": 1798613859428
+      "lastUpdatedAt": 1798639803426
     },
     "navigation": {
-      "domContentLoadedMs": 25.33,
-      "loadEventMs": 36.17
+      "domContentLoadedMs": 32.03,
+      "loadEventMs": 45.93
     },
     "memory": {
-      "usedJSHeapSize": 1841130,
-      "totalJSHeapSize": 3039486,
+      "usedJSHeapSize": 3450062,
+      "totalJSHeapSize": 4088062,
       "jsHeapSizeLimit": 4395630592
     },
     "interactions": {
       "rawView": {
         "ready": true,
-        "initialReadyMs": 52.1,
+        "initialReadyMs": 56.83,
         "currentView": "raw",
-        "parseMs": 0.5,
+        "parseMs": 0.8,
         "parseNodeCount": 82,
-        "latestViewSwitchMs": 2.67,
+        "latestViewSwitchMs": 4.33,
         "latestTreeToggleMs": null,
         "viewSwitchSamples": [
-          3.3
+          4.5
         ],
         "treeToggleSamples": [],
         "longTasks": {
@@ -335,19 +335,19 @@
           "maxDuration": 0,
           "totalDuration": 0
         },
-        "lastUpdatedAt": 1798613859440
+        "lastUpdatedAt": 1798639803451
       },
       "treeView": {
         "ready": true,
-        "initialReadyMs": 52.1,
+        "initialReadyMs": 56.83,
         "currentView": "tree",
-        "parseMs": 0.5,
+        "parseMs": 0.8,
         "parseNodeCount": 82,
-        "latestViewSwitchMs": 1.6,
+        "latestViewSwitchMs": 1.87,
         "latestTreeToggleMs": null,
         "viewSwitchSamples": [
-          3.3,
-          1.8
+          4.5,
+          2.1
         ],
         "treeToggleSamples": [],
         "longTasks": {
@@ -355,21 +355,44 @@
           "maxDuration": 0,
           "totalDuration": 0
         },
-        "lastUpdatedAt": 1798613859470
+        "lastUpdatedAt": 1798639803487
       },
       "collapseToggle": {
         "ready": true,
-        "initialReadyMs": 52.1,
+        "initialReadyMs": 56.83,
         "currentView": "tree",
-        "parseMs": 0.5,
+        "parseMs": 0.8,
         "parseNodeCount": 82,
-        "latestViewSwitchMs": 1.6,
-        "latestTreeToggleMs": 0.67,
+        "latestViewSwitchMs": 1.87,
+        "latestTreeToggleMs": 0.63,
         "viewSwitchSamples": [
-          3.3,
-          1.8
+          4.5,
+          2.1
         ],
         "treeToggleSamples": [
+          0.5
+        ],
+        "longTasks": {
+          "count": 0,
+          "maxDuration": 0,
+          "totalDuration": 0
+        },
+        "lastUpdatedAt": 1798639803509
+      },
+      "expandToggle": {
+        "ready": true,
+        "initialReadyMs": 56.83,
+        "currentView": "tree",
+        "parseMs": 0.8,
+        "parseNodeCount": 82,
+        "latestViewSwitchMs": 1.87,
+        "latestTreeToggleMs": 0.8,
+        "viewSwitchSamples": [
+          4.5,
+          2.1
+        ],
+        "treeToggleSamples": [
+          0.5,
           0.8
         ],
         "longTasks": {
@@ -377,55 +400,32 @@
           "maxDuration": 0,
           "totalDuration": 0
         },
-        "lastUpdatedAt": 1798613859500
-      },
-      "expandToggle": {
-        "ready": true,
-        "initialReadyMs": 52.1,
-        "currentView": "tree",
-        "parseMs": 0.5,
-        "parseNodeCount": 82,
-        "latestViewSwitchMs": 1.6,
-        "latestTreeToggleMs": 0.67,
-        "viewSwitchSamples": [
-          3.3,
-          1.8
-        ],
-        "treeToggleSamples": [
-          0.8,
-          0.7
-        ],
-        "longTasks": {
-          "count": 0,
-          "maxDuration": 0,
-          "totalDuration": 0
-        },
-        "lastUpdatedAt": 1798613859533
+        "lastUpdatedAt": 1798639803542
       }
     }
   },
   "lighthouse": {
     "mobile": {
       "preset": "mobile",
-      "performanceScore": 99.67,
-      "firstContentfulPaintMs": 1351.54,
-      "speedIndexMs": 1351.54,
-      "largestContentfulPaintMs": 1546.04,
-      "totalBlockingTimeMs": 0,
+      "performanceScore": 99,
+      "firstContentfulPaintMs": 1381.98,
+      "speedIndexMs": 1381.98,
+      "largestContentfulPaintMs": 1586.65,
+      "totalBlockingTimeMs": 7,
       "cumulativeLayoutShift": 0,
-      "mainThreadWorkBreakdownMs": 443.94,
-      "scriptBootupTimeMs": 43.65
+      "mainThreadWorkBreakdownMs": 539.34,
+      "scriptBootupTimeMs": 61.67
     },
     "desktop": {
       "preset": "desktop",
-      "performanceScore": 90,
-      "firstContentfulPaintMs": 1374.75,
-      "speedIndexMs": 1374.75,
-      "largestContentfulPaintMs": 1543.58,
-      "totalBlockingTimeMs": 0,
+      "performanceScore": 89.33,
+      "firstContentfulPaintMs": 1381.68,
+      "speedIndexMs": 1381.68,
+      "largestContentfulPaintMs": 1588.24,
+      "totalBlockingTimeMs": 7.83,
       "cumulativeLayoutShift": 0,
-      "mainThreadWorkBreakdownMs": 382.48,
-      "scriptBootupTimeMs": 44.29
+      "mainThreadWorkBreakdownMs": 509.93,
+      "scriptBootupTimeMs": 64.69
     }
   },
   "runCount": 3,
@@ -434,31 +434,31 @@
       "mobileAudit": {
         "preset": "mobile",
         "performanceScore": 99,
-        "firstContentfulPaintMs": 1378.49,
-        "speedIndexMs": 1378.49,
-        "largestContentfulPaintMs": 1550.49,
-        "totalBlockingTimeMs": 0,
+        "firstContentfulPaintMs": 1376,
+        "speedIndexMs": 1376,
+        "largestContentfulPaintMs": 1636,
+        "totalBlockingTimeMs": 17,
         "cumulativeLayoutShift": 0,
-        "mainThreadWorkBreakdownMs": 598.32,
-        "scriptBootupTimeMs": 42.62
+        "mainThreadWorkBreakdownMs": 663.94,
+        "scriptBootupTimeMs": 62.81
       },
       "desktopAudit": {
         "preset": "desktop",
-        "performanceScore": 90,
-        "firstContentfulPaintMs": 1375.01,
-        "speedIndexMs": 1375.01,
-        "largestContentfulPaintMs": 1544.01,
-        "totalBlockingTimeMs": 0,
+        "performanceScore": 89,
+        "firstContentfulPaintMs": 1368.92,
+        "speedIndexMs": 1368.92,
+        "largestContentfulPaintMs": 1625.1,
+        "totalBlockingTimeMs": 10,
         "cumulativeLayoutShift": 0,
-        "mainThreadWorkBreakdownMs": 364.64,
-        "scriptBootupTimeMs": 43.2
+        "mainThreadWorkBreakdownMs": 505.61,
+        "scriptBootupTimeMs": 67.22
       },
       "appMetrics": {
         "startup": {
           "ready": true,
-          "initialReadyMs": 51.1,
+          "initialReadyMs": 63.2,
           "currentView": "tree",
-          "parseMs": 0.5,
+          "parseMs": 0.8,
           "parseNodeCount": 82,
           "latestViewSwitchMs": null,
           "latestTreeToggleMs": null,
@@ -469,41 +469,41 @@
             "maxDuration": 0,
             "totalDuration": 0
           },
-          "lastUpdatedAt": 1798613859428
+          "lastUpdatedAt": 1798639803426
         },
         "navigation": {
-          "domContentLoadedMs": 29.20000000001164,
-          "loadEventMs": 46.79999999998836
+          "domContentLoadedMs": 39.69999999999709,
+          "loadEventMs": 62.39999999999418
         }
       }
     },
     {
       "mobileAudit": {
         "preset": "mobile",
-        "performanceScore": 100,
-        "firstContentfulPaintMs": 1374.33,
-        "speedIndexMs": 1374.33,
-        "largestContentfulPaintMs": 1542.33,
-        "totalBlockingTimeMs": 0,
+        "performanceScore": 99,
+        "firstContentfulPaintMs": 1382.25,
+        "speedIndexMs": 1382.25,
+        "largestContentfulPaintMs": 1558.25,
+        "totalBlockingTimeMs": 1,
         "cumulativeLayoutShift": 0,
-        "mainThreadWorkBreakdownMs": 371.21,
-        "scriptBootupTimeMs": 44.7
+        "mainThreadWorkBreakdownMs": 463.61,
+        "scriptBootupTimeMs": 56.71
       },
       "desktopAudit": {
         "preset": "desktop",
         "performanceScore": 90,
-        "firstContentfulPaintMs": 1374.68,
-        "speedIndexMs": 1374.68,
-        "largestContentfulPaintMs": 1543.68,
-        "totalBlockingTimeMs": 0,
+        "firstContentfulPaintMs": 1382.88,
+        "speedIndexMs": 1382.88,
+        "largestContentfulPaintMs": 1560.88,
+        "totalBlockingTimeMs": 3,
         "cumulativeLayoutShift": 0,
-        "mainThreadWorkBreakdownMs": 419.31,
-        "scriptBootupTimeMs": 44.12
+        "mainThreadWorkBreakdownMs": 495.87,
+        "scriptBootupTimeMs": 68.28
       },
       "appMetrics": {
         "startup": {
           "ready": true,
-          "initialReadyMs": 52.6,
+          "initialReadyMs": 52.3,
           "currentView": "tree",
           "parseMs": 0.2,
           "parseNodeCount": 82,
@@ -516,43 +516,43 @@
             "maxDuration": 0,
             "totalDuration": 0
           },
-          "lastUpdatedAt": 1798613870396
+          "lastUpdatedAt": 1798639814879
         },
         "navigation": {
-          "domContentLoadedMs": 23.29999999998836,
-          "loadEventMs": 30.900000000023283
+          "domContentLoadedMs": 28.70000000001164,
+          "loadEventMs": 37.70000000001164
         }
       }
     },
     {
       "mobileAudit": {
         "preset": "mobile",
-        "performanceScore": 100,
-        "firstContentfulPaintMs": 1301.8,
-        "speedIndexMs": 1301.8,
-        "largestContentfulPaintMs": 1545.3,
-        "totalBlockingTimeMs": 0,
+        "performanceScore": 99,
+        "firstContentfulPaintMs": 1387.7,
+        "speedIndexMs": 1387.7,
+        "largestContentfulPaintMs": 1565.7,
+        "totalBlockingTimeMs": 3,
         "cumulativeLayoutShift": 0,
-        "mainThreadWorkBreakdownMs": 362.28,
-        "scriptBootupTimeMs": 43.64
+        "mainThreadWorkBreakdownMs": 490.46,
+        "scriptBootupTimeMs": 65.5
       },
       "desktopAudit": {
         "preset": "desktop",
-        "performanceScore": 90,
-        "firstContentfulPaintMs": 1374.56,
-        "speedIndexMs": 1374.56,
-        "largestContentfulPaintMs": 1543.06,
-        "totalBlockingTimeMs": 0,
+        "performanceScore": 89,
+        "firstContentfulPaintMs": 1393.25,
+        "speedIndexMs": 1393.25,
+        "largestContentfulPaintMs": 1578.75,
+        "totalBlockingTimeMs": 10.5,
         "cumulativeLayoutShift": 0,
-        "mainThreadWorkBreakdownMs": 363.5,
-        "scriptBootupTimeMs": 45.56
+        "mainThreadWorkBreakdownMs": 528.3,
+        "scriptBootupTimeMs": 58.56
       },
       "appMetrics": {
         "startup": {
           "ready": true,
-          "initialReadyMs": 52.6,
+          "initialReadyMs": 55,
           "currentView": "tree",
-          "parseMs": 0.2,
+          "parseMs": 0.3,
           "parseNodeCount": 82,
           "latestViewSwitchMs": null,
           "latestTreeToggleMs": null,
@@ -563,11 +563,11 @@
             "maxDuration": 0,
             "totalDuration": 0
           },
-          "lastUpdatedAt": 1798613881224
+          "lastUpdatedAt": 1798639826157
         },
         "navigation": {
-          "domContentLoadedMs": 23.5,
-          "loadEventMs": 30.79999999998836
+          "domContentLoadedMs": 27.699999999982538,
+          "loadEventMs": 37.69999999998254
         }
       }
     }
@@ -582,7 +582,7 @@
         "target": 100,
         "unit": "ms",
         "sourceSection": "6.1 Hard Constraints",
-        "actual": 52.1,
+        "actual": 56.83,
         "status": "pass"
       },
       {
@@ -593,7 +593,7 @@
         "target": 50,
         "unit": "ms",
         "sourceSection": "6.1 Hard Constraints",
-        "actual": 2.67,
+        "actual": 4.33,
         "status": "pass"
       },
       {
@@ -604,7 +604,7 @@
         "target": 16,
         "unit": "ms",
         "sourceSection": "6.1 Hard Constraints",
-        "actual": 0.67,
+        "actual": 0.8,
         "status": "pass"
       },
       {
@@ -670,7 +670,7 @@
             "target": 2500,
             "unit": "ms",
             "note": "web.dev defines good LCP as 2.5s or less at the 75th percentile.",
-            "actual": 1546.04,
+            "actual": 1586.65,
             "status": "pass"
           },
           {
@@ -724,7 +724,7 @@
             "target": 90,
             "unit": "score",
             "note": "Chrome Docs classifies 90-100 as Good.",
-            "actual": 99.67,
+            "actual": 99,
             "status": "pass"
           },
           {
@@ -735,8 +735,8 @@
             "target": 90,
             "unit": "score",
             "note": "Chrome Docs classifies 90-100 as Good.",
-            "actual": 90,
-            "status": "pass"
+            "actual": 89.33,
+            "status": "fail"
           }
         ]
       }

@@ -8,24 +8,24 @@
     "repository": "https://github.com/vaporsoft-dev/kata"
   },
   "build": {
-    "generatedAt": "2026-12-30T06:57:22.992Z",
-    "commit": "5612726cc714b051dab8a5eadef4952054c57d48",
+    "generatedAt": "2026-12-30T14:09:44.102Z",
+    "commit": "e5220b3b5b1f2b57c991b97753594aeb8a4bf535",
     "branch": "main",
-    "durationMs": 4140.24,
+    "durationMs": 6184.89,
     "bundle": {
       "initialGzipKB": 27.74,
-      "totalGzipKB": 193.09
+      "totalGzipKB": 193.08
     }
   },
   "performance": {
     "budgets": {
       "firstRenderMs": {
-        "actual": 52.1,
+        "actual": 56.83,
         "target": 100,
         "pass": true
       },
       "viewSwitchMs": {
-        "actual": 3.3,
+        "actual": 4.5,
         "target": 50
       },
       "expandCollapseMs": {
@@ -39,23 +39,23 @@
     },
     "lighthouse": {
       "mobile": {
-        "score": 99.67,
-        "fcp": 1351.54,
-        "lcp": 1546.04,
-        "tbt": 0,
+        "score": 99,
+        "fcp": 1381.98,
+        "lcp": 1586.65,
+        "tbt": 7,
         "cls": 0
       },
       "desktop": {
-        "score": 90,
-        "fcp": 1374.75,
-        "lcp": 1543.58,
-        "tbt": 0,
+        "score": 89.33,
+        "fcp": 1381.68,
+        "lcp": 1588.24,
+        "tbt": 7.83,
         "cls": 0
       }
     },
     "coreWebVitals": {
       "lcp": {
-        "actual": 1546.04,
+        "actual": 1586.65,
         "target": 2500,
         "unit": "ms"
       },
@@ -99,7 +99,7 @@
   "environment": {
     "node": "v24.24.0",
     "platform": "linux x64",
-    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
     "chromePath": "unknown"
   }
 }
