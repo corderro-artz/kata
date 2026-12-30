@@ -12,9 +12,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  # Needed to dispatch Deploy Pages once new reports land (see the last step).
-  actions: write
+  contents: read
 
 concurrency:
   group: perf-report
@@ -27,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
@@ -44,21 +42,55 @@ jobs:
         env:
           CHROME_PATH: ${{ steps.setup-chrome.outputs.chrome-path }}
 
-      - name: Commit updated reports
-        id: commit
+      # The new reports leave this job as a patch. This job runs npm packages, so it holds no key that can push.
+      - name: Collect the updated reports
+        id: collect
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add reports/performance/ public/samples/
           if git diff --staged --quiet; then
             echo "No report changes to commit."
-            echo "pushed=false" >> "$GITHUB_OUTPUT"
-            exit 0
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git diff --staged --binary > "$RUNNER_TEMP/reports.patch"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - uses: actions/upload-artifact@v4
+        if: steps.collect.outputs.changed == 'true'
+        with:
+          name: reports-patch
+          path: ${{ runner.temp }}/reports.patch
+          retention-days: 1
+
+    outputs:
+      changed: ${{ steps.collect.outputs.changed }}
+
+  # main takes changes only through a pull request. The deploy key is one of the two bypasses, so it is loaded
+  # here and nowhere else, and this job runs no third-party code beyond GitHub's own actions.
+  publish:
+    name: Save the report to main
+    needs: report
+    if: needs.report.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ssh-key: ${{ secrets.MAIN_PUSH_KEY }}
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: reports-patch
+          path: ${{ runner.temp }}
+
+      # Only the two report folders are applied, whatever else the patch holds.
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git apply --index --include='reports/performance/*' --include='public/samples/*' "$RUNNER_TEMP/reports.patch"
           git commit -m "chore: update performance reports"
           for attempt in 1 2 3; do
             if git push; then
-              echo "pushed=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             echo "Push rejected (attempt $attempt); rebasing onto origin/main."
@@ -67,14 +99,5 @@ jobs:
           echo "::error::Could not push performance reports after 3 attempts."
           exit 1
 
-      # No explicit deploy step. The app fetches
-      # public/samples/latest-profile.json at runtime, so the refreshed report
-      # does have to reach the published site — but Cloudflare Pages builds
-      # this repository from the push webhook, and the commit above is enough.
-      #
-      # This used to dispatch deploy-pages.yml, because a push authenticated
-      # with GITHUB_TOKEN deliberately does not start a GitHub Actions run.
-      # That restriction is specific to Actions: GitHub still delivers the push
-      # webhook to installed GitHub Apps, so Cloudflare sees it. Verified on
-      # commit 8f7823d, which this workflow pushed and Cloudflare built
-      # unprompted as a github:push deployment.
+# A push made with the deploy key starts workflows. This one ignores the two report folders, so it does not start
+# itself again; CI and the site notice run on the report commit, and Cloudflare Pages builds it.
