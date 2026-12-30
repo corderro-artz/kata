@@ -448,7 +448,7 @@ function buildSampleProfile(ctx) {
       description: 'Local-first structured text parser and visualizer',
       copyright: `Copyright © 2026 Corderro Artz / Vaporsoft`,
       license: 'MIT',
-      repository: 'https://github.com/corderro-artz/kata',
+      repository: 'https://github.com/vaporsoft-dev/kata',
     },
     build: {
       generatedAt: ctx.generatedAt,

@@ -1,5 +1,5 @@
-﻿[![Vaporsoft](https://raw.githubusercontent.com/corderro-artz/corderro-artz.github.io/main/public/brand/vaporsoft/vaporsoft-logo.svg)](https://www.vaporsoft.dev)
-[![Kata](https://raw.githubusercontent.com/corderro-artz/corderro-artz.github.io/main/public/brand/kata/kata-icon.svg)](https://github.com/corderro-artz/kata)
+﻿[![Vaporsoft](https://raw.githubusercontent.com/vaporsoft-dev/vaporsoft-dev.github.io/main/public/brand/vaporsoft/vaporsoft-logo.svg)](https://www.vaporsoft.dev)
+[![Kata](https://raw.githubusercontent.com/vaporsoft-dev/vaporsoft-dev.github.io/main/public/brand/kata/kata-icon.svg)](https://github.com/vaporsoft-dev/kata)
 
 # Kata
 
@@ -8,26 +8,25 @@
 Kata is a worker-first, offline-capable PWA for parsing, inspecting, comparing, and exporting structured text directly in the browser. It is designed for mixed audiences: fast enough for performance-sensitive workflows, but approachable enough for developers who need a self-contained tool with no backend dependency after load.
 
 **Access**  
-[![Live Site](https://img.shields.io/website?url=https%3A%2F%2Fcorderro-artz.github.io%2Fkata%2F&label=Live%20Site&logo=githubpages&logoColor=white)](https://corderro-artz.github.io/kata/)
+[![Live Site](https://img.shields.io/website?url=https%3A%2F%2Fkata.vaporsoft.dev%2F&label=Live%20Site&logo=cloudflarepages&logoColor=white)](https://kata.vaporsoft.dev/)
 
 **Delivery**  
-[![CI](https://img.shields.io/github/actions/workflow/status/corderro-artz/kata/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/corderro-artz/kata/actions/workflows/ci.yml)
-[![Deploy Pages](https://img.shields.io/github/actions/workflow/status/corderro-artz/kata/deploy-pages.yml?branch=main&label=Pages&logo=githubactions&logoColor=white)](https://github.com/corderro-artz/kata/actions/workflows/deploy-pages.yml)
-[![Performance Report](https://img.shields.io/github/actions/workflow/status/corderro-artz/kata/perf-report.yml?branch=main&label=Perf%20Report&logo=githubactions&logoColor=white)](https://github.com/corderro-artz/kata/actions/workflows/perf-report.yml)
-[![Release](https://img.shields.io/github/v/tag/corderro-artz/kata?sort=semver&label=Release&logo=git&logoColor=white)](https://github.com/corderro-artz/kata/tags)
-[![License: MIT](https://img.shields.io/badge/License-MIT-F7C948?logo=open-source-initiative&logoColor=white)](https://github.com/corderro-artz/kata/blob/main/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/vaporsoft-dev/kata/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/vaporsoft-dev/kata/actions/workflows/ci.yml)
+[![Performance Report](https://img.shields.io/github/actions/workflow/status/vaporsoft-dev/kata/perf-report.yml?branch=main&label=Perf%20Report&logo=githubactions&logoColor=white)](https://github.com/vaporsoft-dev/kata/actions/workflows/perf-report.yml)
+[![Release](https://img.shields.io/github/v/tag/vaporsoft-dev/kata?sort=semver&label=Release&logo=git&logoColor=white)](https://github.com/vaporsoft-dev/kata/tags)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F7C948?logo=open-source-initiative&logoColor=white)](https://github.com/vaporsoft-dev/kata/blob/main/LICENSE)
 
 **Runtime**  
-[![Node 20+](https://img.shields.io/badge/Node-20%2B-5FA04E?logo=nodedotjs&logoColor=white)](https://github.com/corderro-artz/kata/blob/main/package.json)
+[![Node 20+](https://img.shields.io/badge/Node-20%2B-5FA04E?logo=nodedotjs&logoColor=white)](https://github.com/vaporsoft-dev/kata/blob/main/package.json)
 [![Chromium Features](https://img.shields.io/badge/Browser-Chromium%20recommended-1f6feb?logo=googlechrome&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/API/File_System_API)
 
 **Performance**  
-[![Bundle Gzip](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcorderro-artz%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Fbundle-gzip.json)](https://github.com/corderro-artz/kata/blob/main/reports/performance/latest.md)
-[![First Render](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcorderro-artz%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Ffirst-render.json)](https://github.com/corderro-artz/kata/blob/main/reports/performance/latest.md)
-[![View Switch](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcorderro-artz%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Fview-switch.json)](https://github.com/corderro-artz/kata/blob/main/reports/performance/latest.md)
-[![Lighthouse Mobile](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcorderro-artz%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Flighthouse-mobile.json)](https://github.com/corderro-artz/kata/blob/main/reports/performance/latest.md)
-[![Lighthouse Desktop](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcorderro-artz%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Flighthouse-desktop.json)](https://github.com/corderro-artz/kata/blob/main/reports/performance/latest.md)
-[![Long Tasks](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcorderro-artz%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Flong-tasks.json)](https://github.com/corderro-artz/kata/blob/main/reports/performance/latest.md)
+[![Bundle Gzip](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvaporsoft-dev%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Fbundle-gzip.json)](https://github.com/vaporsoft-dev/kata/blob/main/reports/performance/latest.md)
+[![First Render](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvaporsoft-dev%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Ffirst-render.json)](https://github.com/vaporsoft-dev/kata/blob/main/reports/performance/latest.md)
+[![View Switch](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvaporsoft-dev%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Fview-switch.json)](https://github.com/vaporsoft-dev/kata/blob/main/reports/performance/latest.md)
+[![Lighthouse Mobile](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvaporsoft-dev%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Flighthouse-mobile.json)](https://github.com/vaporsoft-dev/kata/blob/main/reports/performance/latest.md)
+[![Lighthouse Desktop](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvaporsoft-dev%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Flighthouse-desktop.json)](https://github.com/vaporsoft-dev/kata/blob/main/reports/performance/latest.md)
+[![Long Tasks](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fvaporsoft-dev%2Fkata%2Fmain%2Freports%2Fperformance%2Fbadges%2Flong-tasks.json)](https://github.com/vaporsoft-dev/kata/blob/main/reports/performance/latest.md)
 
 ## Table of Contents
 
@@ -104,7 +103,7 @@ npm run perf:report
 
 ## Architecture
 
-Kata follows a worker-first architecture with a thin Preact UI layer, virtualized rendering, and base-aware PWA configuration for local and GitHub Pages deployments.
+Kata follows a worker-first architecture with a thin Preact UI layer, virtualized rendering, and base-aware PWA configuration for local and hosted builds.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/architecture-dark.svg">
@@ -119,7 +118,7 @@ Kata follows a worker-first architecture with a thin Preact UI layer, virtualize
 - Keep main-thread blocking low by pushing heavy parsing and export work into workers.
 - Favor local-first workflows with no required backend after the app shell loads.
 - Render only what is visible so large documents remain interactive.
-- Keep deployment base paths configurable so the same app works locally and on GitHub Pages.
+- Keep deployment base paths configurable so the same app works locally and on Cloudflare Pages.
 
 ## Performance
 
@@ -170,11 +169,11 @@ npm run perf:report
 
 ## Deployment
 
-Kata is deployed to GitHub Pages and uses a configurable app base so the same build can run from `/` locally and from a repository path in hosted environments.
+Kata is deployed to Cloudflare Pages, which builds every push to `main` and serves it from the root of its own domain. The app base is `/` by default and stays configurable for a host that serves it from a path.
 
-- Environment: GitHub Pages
-- Workflow: [Deploy Pages workflow](.github/workflows/deploy-pages.yml)
-- Live URL: [Kata live site](https://corderro-artz.github.io/kata/)
+- Environment: Cloudflare Pages, connected to this repository
+- Build: `npm run build`, output folder `dist`
+- Live URL: [kata.vaporsoft.dev](https://kata.vaporsoft.dev/)
 - Performance automation: [Performance Report workflow](.github/workflows/perf-report.yml)
 
 ## Troubleshooting
@@ -189,20 +188,18 @@ Use these constraints when local behavior does not match the hosted app or when 
 
 | Resource | Link |
 | --- | --- |
-| Repository | [github.com/corderro-artz/kata](https://github.com/corderro-artz/kata) |
-| Live site | [corderro-artz.github.io/kata](https://corderro-artz.github.io/kata/) |
-| Specification | [specification.md](specification.md) |
+| Repository | [github.com/vaporsoft-dev/kata](https://github.com/vaporsoft-dev/kata) |
+| Live site | [kata.vaporsoft.dev](https://kata.vaporsoft.dev/) |
 | Performance summary | [reports/performance/latest.md](reports/performance/latest.md) |
 | CI workflow | [.github/workflows/ci.yml](.github/workflows/ci.yml) |
-| Pages workflow | [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml) |
 | Performance workflow | [.github/workflows/perf-report.yml](.github/workflows/perf-report.yml) |
-| Releases | [GitHub releases](https://github.com/corderro-artz/kata/releases) |
-| Tags | [Git tags](https://github.com/corderro-artz/kata/tags) |
+| Releases | [GitHub releases](https://github.com/vaporsoft-dev/kata/releases) |
+| Tags | [Git tags](https://github.com/vaporsoft-dev/kata/tags) |
 | License | [LICENSE](LICENSE) |
-| Issues | [GitHub issues](https://github.com/corderro-artz/kata/issues) |
-| Pull requests | [GitHub pull requests](https://github.com/corderro-artz/kata/pulls) |
-| Actions | [GitHub Actions](https://github.com/corderro-artz/kata/actions) |
-| Security | [GitHub security overview](https://github.com/corderro-artz/kata/security) |
+| Issues | [GitHub issues](https://github.com/vaporsoft-dev/kata/issues) |
+| Pull requests | [GitHub pull requests](https://github.com/vaporsoft-dev/kata/pulls) |
+| Actions | [GitHub Actions](https://github.com/vaporsoft-dev/kata/actions) |
+| Security | [GitHub security overview](https://github.com/vaporsoft-dev/kata/security) |
 | Vaporsoft | [vaporsoft.dev](https://www.vaporsoft.dev) |
 
 ## Contributing
